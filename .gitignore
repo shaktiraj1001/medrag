@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+venv/
+.venv/
+evaluation/eval_report.json
