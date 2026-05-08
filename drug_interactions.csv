@@ -1,0 +1,26 @@
+drug_a,drug_b,severity,interaction_description
+warfarin,aspirin,HIGH,Increased bleeding risk due to combined anticoagulant and antiplatelet effects
+warfarin,ibuprofen,HIGH,NSAIDs inhibit platelet function and can displace warfarin from protein binding
+metformin,alcohol,MODERATE,Combined use increases risk of lactic acidosis
+lisinopril,potassium,MODERATE,ACE inhibitors can cause hyperkalemia; potassium supplements amplify this
+simvastatin,clarithromycin,HIGH,Clarithromycin inhibits CYP3A4 increasing statin levels and myopathy risk
+clopidogrel,omeprazole,MODERATE,Omeprazole inhibits CYP2C19 reducing clopidogrel activation
+digoxin,amiodarone,HIGH,Amiodarone increases digoxin levels leading to toxicity risk
+fluoxetine,tramadol,HIGH,Risk of serotonin syndrome due to combined serotonergic activity
+methotrexate,nsaids,HIGH,NSAIDs reduce renal clearance of methotrexate causing toxicity
+ciprofloxacin,antacids,MODERATE,Antacids chelate ciprofloxacin reducing its absorption by up to 90%
+atorvastatin,erythromycin,MODERATE,Erythromycin inhibits CYP3A4 increasing statin exposure
+lithium,ibuprofen,HIGH,NSAIDs reduce lithium renal clearance increasing toxicity risk
+phenytoin,fluconazole,HIGH,Fluconazole inhibits phenytoin metabolism causing toxicity
+sildenafil,nitrates,HIGH,Combined vasodilation causes severe hypotension; contraindicated
+codeine,benzodiazepines,HIGH,Additive CNS and respiratory depression; overdose risk
+metformin,contrast_dye,HIGH,Risk of lactic acidosis; metformin should be held before contrast procedures
+ssri,maois,HIGH,Serotonin syndrome risk; washout period required between classes
+warfarin,amoxicillin,MODERATE,Antibiotics alter gut flora affecting vitamin K production and INR
+amlodipine,simvastatin,MODERATE,Amlodipine increases simvastatin exposure; dose cap recommended
+tacrolimus,fluconazole,HIGH,Fluconazole markedly elevates tacrolimus levels causing nephrotoxicity
+insulin,alcohol,MODERATE,Alcohol masks hypoglycemia symptoms and can unpredictably alter glucose
+digoxin,furosemide,MODERATE,Furosemide-induced hypokalemia increases digoxin toxicity risk
+carbamazepine,oral_contraceptives,HIGH,Carbamazepine induces CYP3A4 reducing contraceptive efficacy
+theophylline,ciprofloxacin,HIGH,Ciprofloxacin inhibits theophylline metabolism causing toxicity
+spironolactone,ace_inhibitors,MODERATE,Combined use risks hyperkalemia especially in renal impairment

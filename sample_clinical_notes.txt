@@ -1,0 +1,132 @@
+PATIENT CLINICAL NOTE — SYNTHETIC DATA ONLY
+==========================================
+Patient ID: SYN-001
+Date: 2024-01-15
+Department: Cardiology
+
+CHIEF COMPLAINT:
+Patient presents with fatigue, mild shortness of breath on exertion, and occasional
+palpitations for the past 3 weeks.
+
+MEDICAL HISTORY:
+- Atrial fibrillation (diagnosed 2021)
+- Type 2 Diabetes Mellitus
+- Hypertension
+- Chronic Kidney Disease Stage 2
+
+CURRENT MEDICATIONS:
+- Warfarin 5mg daily (for AF anticoagulation, target INR 2.0-3.0)
+- Metformin 1000mg twice daily (diabetes management)
+- Lisinopril 10mg daily (hypertension + renal protection)
+- Digoxin 0.125mg daily (rate control in AF)
+- Furosemide 40mg daily (fluid management)
+- Potassium chloride 20mEq daily (electrolyte replacement)
+
+ASSESSMENT:
+INR trending above therapeutic range at 3.8 on last check. Patient started taking
+ibuprofen 400mg as needed for back pain without consulting physician. This combination
+of warfarin and ibuprofen presents significant bleeding risk.
+
+The concurrent use of lisinopril and potassium supplementation requires close
+electrolyte monitoring given the patient's CKD. Furosemide-induced hypokalemia
+could paradoxically worsen digoxin toxicity risk.
+
+PLAN:
+1. Discontinue ibuprofen immediately; switch to acetaminophen for pain management
+2. Recheck INR in 3 days
+3. Monitor serum potassium and creatinine weekly
+4. Patient education on drug interactions and OTC medication use
+5. Follow up in 2 weeks
+
+PHYSICIAN: Dr. [SYNTHETIC]
+==========================================
+
+
+PATIENT CLINICAL NOTE — SYNTHETIC DATA ONLY
+==========================================
+Patient ID: SYN-002
+Date: 2024-02-03
+Department: Internal Medicine
+
+CHIEF COMPLAINT:
+66-year-old male with confusion, nausea, and visual disturbances (yellow-green halos)
+presenting to ED.
+
+MEDICAL HISTORY:
+- Congestive Heart Failure (EF 35%)
+- Chronic Atrial Fibrillation
+- Hypertension
+- Hypothyroidism
+
+CURRENT MEDICATIONS:
+- Digoxin 0.25mg daily
+- Furosemide 80mg daily
+- Amiodarone 200mg daily (added 6 weeks ago for rhythm control)
+- Levothyroxine 100mcg daily
+- Lisinopril 5mg daily
+
+ASSESSMENT:
+Digoxin toxicity suspected based on clinical presentation. Serum digoxin level
+returned at 3.1 ng/mL (therapeutic: 0.5-2.0 ng/mL). Amiodarone, added 6 weeks
+ago, inhibits P-glycoprotein and reduces renal clearance of digoxin, substantially
+increasing digoxin plasma levels. Furosemide-induced hypokalemia at K+ 3.1 mEq/L
+further sensitises the myocardium to digoxin toxicity.
+
+The combination of amiodarone and digoxin without dose reduction of digoxin is
+a well-documented high-severity interaction that was missed at the time of
+amiodarone initiation.
+
+PLAN:
+1. Hold digoxin immediately
+2. Correct hypokalemia with IV potassium replacement
+3. Continuous cardiac monitoring
+4. Consider digoxin-specific antibody fragments (Digibind) if deterioration
+5. Reduce digoxin dose to 0.125mg when restarted; monitor levels closely
+6. Medication reconciliation and pharmacist review before discharge
+
+PHYSICIAN: Dr. [SYNTHETIC]
+==========================================
+
+
+PATIENT CLINICAL NOTE — SYNTHETIC DATA ONLY
+==========================================
+Patient ID: SYN-003
+Date: 2024-03-10
+Department: Psychiatry Liaison
+
+CHIEF COMPLAINT:
+Referral from internal medicine for evaluation of altered mental status and
+autonomic instability in a 42-year-old female admitted 48 hours ago.
+
+MEDICAL HISTORY:
+- Major Depressive Disorder
+- Chronic Pain Syndrome
+- Fibromyalgia
+
+MEDICATIONS ON ADMISSION:
+- Fluoxetine 40mg daily (SSRI, started 8 months ago)
+- Tramadol 50mg four times daily (chronic pain management)
+- Diazepam 5mg at bedtime (anxiety, prescribed by GP)
+
+ASSESSMENT:
+Clinical picture consistent with serotonin syndrome: hyperthermia (38.9C),
+diaphoresis, agitation, tremor, clonus. The combination of fluoxetine (SSRI)
+and tramadol (which inhibits serotonin reuptake and is a weak mu-opioid agonist)
+creates significant serotonergic excess.
+
+The concurrent benzodiazepine adds CNS depression on top of the serotonergic
+and opioid activity, masking early warning signs of toxicity.
+
+This interaction between SSRIs and tramadol is classified as high-severity and
+should have been flagged at prescribing. Patient was not warned about symptoms
+to watch for.
+
+PLAN:
+1. Discontinue tramadol and fluoxetine immediately
+2. Supportive care: cooling measures, IV fluids, benzodiazepines for agitation
+3. Consider cyproheptadine (serotonin antagonist) if symptoms worsen
+4. Switch to duloxetine after full washout (8 weeks) with different analgesic
+5. Pharmacovigilance report filed
+
+PHYSICIAN: Dr. [SYNTHETIC]
+==========================================
